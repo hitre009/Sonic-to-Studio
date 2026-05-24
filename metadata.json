@@ -1,0 +1,6 @@
+{
+  "name": "AI Audio to Video Converter",
+  "description": "Transform any audio file into a visually stunning video complete with AI-generated scenes, dynamic cast details, subtitles, and real-time metadata overlays. Record and export the final visual video with sync'd audio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
